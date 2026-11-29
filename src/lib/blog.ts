@@ -26,6 +26,10 @@ export type BlogPost = {
 
 const blogSources: BlogSource[] = [
   {
+    slug: "robert-lastig-o-sahare-i-glyukoze",
+    sourcePath: path.join(root, "src", "content", "blog", "robert-lastig-o-sahare-i-glyukoze.md"),
+  },
+  {
     slug: "12-mifov-o-karnivor-diete",
     sourcePath: path.join(root, "src", "content", "blog", "12-mifov-o-karnivor-diete.md"),
   },
