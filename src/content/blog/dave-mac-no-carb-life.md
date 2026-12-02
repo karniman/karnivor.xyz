@@ -26,30 +26,30 @@ tags:
 
 Из 2 123 рассказов гостей Дэйва Мака мы взяли 20 тем, которые они упоминали чаще всего. Для каждой темы мы сложили три категории архива — «стало отчасти лучше», «стало лучше» и «прошло полностью» — и расположили строки по убыванию числа сообщений об улучшении. Архив ведёт подсчёт по выпускам, поэтому повторные появления одного гостя могли учитываться отдельно.
 
-Проценты в обеих колонках рассчитаны от всех 2 123 рассказов. Случаи с меткой «прошло полностью» входят в число улучшений.
+Доля сообщивших об улучшении рассчитана от всех 2 123 рассказов. В последней колонке доля ответов «прошло полностью» рассчитана среди гостей, сообщивших об улучшении по этой теме.
 
-| Место | Что улучшилось, по словам гостей | Сообщили об улучшении, чел. (%) | «Прошло полностью», чел. (%) |
+| Место | Что улучшилось, по словам гостей | Сообщили об улучшении, чел. (%) | Из них «прошло полностью», чел. (%) |
 | ---: | --- | ---: | ---: |
-| 1 | [Утомляемость и нехватка энергии](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Energy+%26+fatigue) | 1 646 (77,5 %) | 366 (17,2 %) |
-| 2 | [«Туман в голове»](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Brain+fog) | 897 (42,3 %) | 308 (14,5 %) |
-| 3 | [Сон](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Sleep) | 831 (39,1 %) | 164 (7,7 %) |
-| 4 | [Пищевая тяга и навязчивое желание есть](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Food+addiction+%26+cravings) | 756 (35,6 %) | 472 (22,2 %) |
-| 5 | [Боль в суставах](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Joint+pain) | 610 (28,7 %) | 353 (16,6 %) |
-| 6 | [Снижение веса](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Weight+loss) | 563 (26,5 %) | 134 (6,3 %) |
-| 7 | [Хроническая боль](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Chronic+pain) | 545 (25,7 %) | 314 (14,8 %) |
-| 8 | [Психологическое самочувствие](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Mental+wellbeing) | 540 (25,4 %) | 46 (2,2 %) |
-| 9 | [Настроение](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Mood) | 528 (24,9 %) | 81 (3,8 %) |
-| 10 | [Состояние кожи](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Skin) | 512 (24,1 %) | 243 (11,4 %) |
-| 11 | [Голод](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Hunger) | 495 (23,3 %) | 179 (8,4 %) |
-| 12 | [Сила и физическая форма](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Strength+%26+fitness) | 487 (22,9 %) | 94 (4,4 %) |
-| 13 | [Депрессия](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Depression) | 481 (22,7 %) | 188 (8,9 %) |
-| 14 | [Тревога](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Anxiety) | 451 (21,2 %) | 188 (8,9 %) |
-| 15 | [Повышенное артериальное давление](https://www.no-carb.life/search?ch=host%3Adave-mac&q=High+blood+pressure) | 375 (17,7 %) | 141 (6,6 %) |
-| 16 | [Пищеварительные жалобы](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Digestive+issues) | 364 (17,1 %) | 155 (7,3 %) |
-| 17 | [Артрит](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Arthritis) | 347 (16,3 %) | 166 (7,8 %) |
-| 18 | [Воспаление](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Inflammation) | 335 (15,8 %) | 160 (7,5 %) |
-| 19 | [Диабет 2-го типа](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Type+2+diabetes) | 312 (14,7 %) | 150 (7,1 %) |
-| 20 | [Вздутие и газообразование](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Bloating+%26+gas) | 298 (14,0 %) | 238 (11,2 %) |
+| 1 | [Утомляемость и нехватка энергии](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Energy+%26+fatigue) | 1 646 (77,5 %) | 366 (22,2 %) |
+| 2 | [«Туман в голове»](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Brain+fog) | 897 (42,3 %) | 308 (34,3 %) |
+| 3 | [Сон](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Sleep) | 831 (39,1 %) | 164 (19,7 %) |
+| 4 | [Пищевая тяга и навязчивое желание есть](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Food+addiction+%26+cravings) | 756 (35,6 %) | 472 (62,4 %) |
+| 5 | [Боль в суставах](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Joint+pain) | 610 (28,7 %) | 353 (57,9 %) |
+| 6 | [Снижение веса](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Weight+loss) | 563 (26,5 %) | 134 (23,8 %) |
+| 7 | [Хроническая боль](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Chronic+pain) | 545 (25,7 %) | 314 (57,6 %) |
+| 8 | [Психологическое самочувствие](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Mental+wellbeing) | 540 (25,4 %) | 46 (8,5 %) |
+| 9 | [Настроение](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Mood) | 528 (24,9 %) | 81 (15,3 %) |
+| 10 | [Состояние кожи](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Skin) | 512 (24,1 %) | 243 (47,5 %) |
+| 11 | [Голод](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Hunger) | 495 (23,3 %) | 179 (36,2 %) |
+| 12 | [Сила и физическая форма](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Strength+%26+fitness) | 487 (22,9 %) | 94 (19,3 %) |
+| 13 | [Депрессия](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Depression) | 481 (22,7 %) | 188 (39,1 %) |
+| 14 | [Тревога](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Anxiety) | 451 (21,2 %) | 188 (41,7 %) |
+| 15 | [Повышенное артериальное давление](https://www.no-carb.life/search?ch=host%3Adave-mac&q=High+blood+pressure) | 375 (17,7 %) | 141 (37,6 %) |
+| 16 | [Пищеварительные жалобы](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Digestive+issues) | 364 (17,1 %) | 155 (42,6 %) |
+| 17 | [Артрит](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Arthritis) | 347 (16,3 %) | 166 (47,8 %) |
+| 18 | [Воспаление](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Inflammation) | 335 (15,8 %) | 160 (47,8 %) |
+| 19 | [Диабет 2-го типа](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Type+2+diabetes) | 312 (14,7 %) | 150 (48,1 %) |
+| 20 | [Вздутие и газообразование](https://www.no-carb.life/search?ch=host%3Adave-mac&q=Bloating+%26+gas) | 298 (14,0 %) | 238 (79,9 %) |
 
 Чаще всего гости рассказывали, что у них прибавилось сил или отступила усталость. Такое улучшение описали 1 646 человек. Похудение оказалось на шестом месте. Вес обсуждали 1 133 гостя, а об улучшении в этой рубрике сообщили 563.
 
