@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { marked } from "marked";
+import { marked, type Tokens } from "marked";
 
 const root = process.cwd();
 
@@ -25,6 +25,10 @@ export type BlogPost = {
 };
 
 const blogSources: BlogSource[] = [
+  {
+    slug: "dave-mac-no-carb-life",
+    sourcePath: path.join(root, "src", "content", "blog", "dave-mac-no-carb-life.md"),
+  },
   {
     slug: "robert-lastig-o-sahare-i-glyukoze",
     sourcePath: path.join(root, "src", "content", "blog", "robert-lastig-o-sahare-i-glyukoze.md"),
@@ -111,6 +115,21 @@ export async function renderPostMarkdown(post: BlogPost): Promise<string> {
   return marked.parse(post.markdown, {
     async: false,
     gfm: true,
+    walkTokens(token) {
+      if (post.slug !== "dave-mac-no-carb-life" || token.type !== "table") return;
+
+      const table = token as Tokens.Table;
+      for (const row of table.rows) {
+        for (const cell of row.slice(2)) {
+          const percentage = cell.text.match(/\((\d+(?:,\d+)?)\s*%\)$/);
+          if (!percentage) continue;
+
+          const width = percentage[1].replace(",", ".");
+          const bar = `<span class="blog-percent-bar" aria-hidden="true" style="--percent: ${width}%"></span>`;
+          cell.tokens.push({ type: "html", raw: bar, text: bar });
+        }
+      }
+    },
   }) as string;
 }
 

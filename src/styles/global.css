@@ -1513,6 +1513,24 @@ dd {
   margin-top: 34px;
 }
 
+.blog-percent-bar {
+  display: block;
+  width: 5.5rem;
+  height: 0.375rem;
+  margin: 0.375rem 0 0 auto;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.blog-percent-bar::before {
+  display: block;
+  width: var(--percent);
+  height: 100%;
+  background: var(--accent);
+  content: "";
+}
+
 .reader-pagination {
   justify-content: space-between;
   gap: 18px;
